@@ -13,7 +13,7 @@ Don't look at the code.  It's gross.
     LAX (KLAX) - Los Angeles International Airport (Los Angeles, CA, US)
     IAD (KIAD) - Washington Dulles International Airport (Dulles, VA, US)
     FRA (EDDF) - Frankfurt Main Airport (Frankfurt am Main, DE)
-    SJC (KSJC) - Norman Y. Mineta San Jose International Airport (San Jose, CA, US)
+    SJC (KSJC) - Mineta San Jose International Airport (San Jose, CA, US)
     CMH (KCMH) - John Glenn Columbus International Airport (Columbus, OH, US)
     BOS (KBOS) - Boston Logan International Airport (Boston, MA, US)
     NYC - New York City (New York City, NY, US)
